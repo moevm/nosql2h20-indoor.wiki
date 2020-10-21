@@ -22,3 +22,6 @@
 
 ## Макет мобильного приложения
 ![](https://github.com/moevm/nosql2h20-indoor/blob/wiki/images/mobile.jpg?raw=true)
+
+## Макет интерфейса импорта/экспорта данных
+![](https://github.com/moevm/nosql2h20-indoor/blob/wiki/images/admin.jpg?raw=true)
