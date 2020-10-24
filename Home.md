@@ -25,3 +25,6 @@
 
 ## Макет интерфейса импорта/экспорта данных
 ![](https://github.com/moevm/nosql2h20-indoor/blob/wiki/images/admin.jpg?raw=true)
+
+## Макет поиска по базе данных
+![](https://github.com/moevm/nosql2h20-indoor/blob/wiki/images/search.png?raw=true)
